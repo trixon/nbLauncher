@@ -37,7 +37,7 @@ final class LauncherOptionsPanel extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        javaFileChooserPanel = new se.trixon.almond.util.swing.dialogs.FileChooserPanel();
+        javaFileChooserPanel = new se.trixon.almond.swing.dialogs.FileChooserPanel();
 
         java.util.ResourceBundle bundle = java.util.ResourceBundle.getBundle("se/trixon/nblauncher/ui/Bundle"); // NOI18N
         javaFileChooserPanel.setHeader(bundle.getString("LauncherOptionsPanel.javaFileChooserPanel.header")); // NOI18N
@@ -75,6 +75,6 @@ final class LauncherOptionsPanel extends javax.swing.JPanel {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private se.trixon.almond.util.swing.dialogs.FileChooserPanel javaFileChooserPanel;
+    private se.trixon.almond.swing.dialogs.FileChooserPanel javaFileChooserPanel;
     // End of variables declaration//GEN-END:variables
 }

@@ -55,7 +55,7 @@
     </DimensionLayout>
   </Layout>
   <SubComponents>
-    <Component class="se.trixon.almond.util.swing.dialogs.FileChooserPanel" name="javaFileChooserPanel">
+    <Component class="se.trixon.almond.swing.dialogs.FileChooserPanel" name="javaFileChooserPanel">
       <Properties>
         <Property name="header" type="java.lang.String" editor="org.netbeans.modules.i18n.form.FormI18nStringEditor">
           <ResourceString bundle="se/trixon/nblauncher/ui/Bundle.properties" key="LauncherOptionsPanel.javaFileChooserPanel.header" replaceFormat="java.util.ResourceBundle.getBundle(&quot;{bundleNameSlashes}&quot;).getString(&quot;{key}&quot;)"/>

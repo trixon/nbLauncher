@@ -18,8 +18,8 @@ package se.trixon.nblauncher;
 import java.io.IOException;
 import org.openide.util.Exceptions;
 import org.openide.windows.IOProvider;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

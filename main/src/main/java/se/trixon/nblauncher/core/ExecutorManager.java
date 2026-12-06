@@ -17,7 +17,7 @@ package se.trixon.nblauncher.core;
 
 import java.util.HashMap;
 import se.trixon.almond.nbp.dialogs.NbMessage;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2024 Patrik Karlström <patrik@trixon.se>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -18,11 +18,12 @@ package se.trixon.nblauncher.actions;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import org.openide.awt.ActionID;
+import se.trixon.almond.core.PomInfo;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.core.ModuleHelper;
 import se.trixon.almond.nbp.dialogs.NbAbout;
-import se.trixon.almond.util.PomInfo;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.AboutModel;
+import se.trixon.almond.swing.AboutModel;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.nblauncher.NbLauncher;
 
 @ActionID(
@@ -34,7 +35,7 @@ public final class AboutAction implements ActionListener {
     @Override
     public void actionPerformed(ActionEvent e) {
         var pomInfo = new PomInfo(NbLauncher.class, "se.trixon.nblauncher", "main");
-        var aboutModel = new AboutModel(SystemHelper.getBundle(NbLauncher.class, "about"), SystemHelper.getResourceAsImageIcon(NbLauncher.class, "about_logo.png"));
+        var aboutModel = new AboutModel(SystemHelper.getBundle(NbLauncher.class, "about"), SwingHelper.getResourceAsImageIcon(NbLauncher.class, "about_logo.png"));
         aboutModel.setAppDate(ModuleHelper.getBuildTime(NbLauncher.class));
         aboutModel.setAppVersion(pomInfo.getVersion());
 
