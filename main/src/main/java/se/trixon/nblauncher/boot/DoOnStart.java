@@ -29,6 +29,7 @@ import se.trixon.nblauncher.core.StorageManager;
 public class DoOnStart implements Runnable {
 
     static {
+        System.setProperty("netbeans.winsys.hideEmptyDocArea", "true");
         System.setProperty("netbeans.winsys.no_help_in_dialogs", "true");
         System.setProperty("netbeans.winsys.no_toolbars", "true");
 
